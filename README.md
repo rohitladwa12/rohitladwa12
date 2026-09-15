@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Rohit Ladwa</h1>
 
 <h3 align="center">
-AI / Software Developer • BTech AI & ML • Building Intelligent Systems & Automation
+AI Engineer • BTech AI & ML • Building LLM Systems, Intelligent Platforms & Scalable Backend Infrastructure
 </h3>
 
 <p align="center">
@@ -23,93 +23,113 @@ AI / Software Developer • BTech AI & ML • Building Intelligent Systems & Aut
 
 ## About Me
 
-I'm a **BTech Artificial Intelligence & Machine Learning student** focused on building practical AI systems and full-stack applications.
+I'm a **BTech Artificial Intelligence & Machine Learning student** and **Student Software Developer Intern at Gem Ventures**, focused on building production-oriented AI systems, intelligent education platforms, and scalable backend infrastructure.
 
-My work spans:
+My work focuses on:
 
 * **Generative AI & LLM applications**
-* **Machine Learning & Deep Learning**
-* **AI-powered automation**
-* **Backend & API development**
+* **RAG & context-aware AI systems**
+* **Machine Learning & NLP**
 * **Computer Vision**
-* **Intelligent assessment systems**
-* **Education technology**
-* **Security-aware application design**
-* **Local and offline AI systems**
+* **AI-powered education platforms**
+* **AI assessment & evaluation systems**
+* **Backend architecture & REST APIs**
+* **Redis-based scalable systems**
+* **AI application security**
+* **Workflow automation**
 
-I enjoy working across the complete system rather than stopping at a model or API call.
+I've worked on systems supporting **15,000+ students, 300+ faculty users, and 5,000+ concurrent users**, combining AI services with real-world academic and placement workflows.
 
 ```text
-Idea → Architecture → Backend → AI/ML → Integration → Deployment
+AI / ML
+   ↓
+Backend & APIs
+   ↓
+Data & Infrastructure
+   ↓
+Intelligent Application
+   ↓
+Production Workflow
 ```
 
 ---
 
-## What I'm Building
+# Featured Projects
 
-### AI Question Paper Generator
+## 1. AI-Based Question Paper Generator
 
-An AI-powered academic assessment system focused on automated question paper generation.
+**AI-powered question-paper generation and assessment platform for GM University**
 
-Key areas include:
+Built an end-to-end system for automating academic assessment preparation using LLMs and structured generation pipelines.
 
-* CO & Bloom's Taxonomy mapping
-* Structured question generation
-* Question validation
-* Duplicate detection
-* Question quality evaluation
-* Blueprint generation
-* Diagram generation
-* Automated paper rendering
-* Faculty-oriented workflows
+### Key Engineering Work
 
-Current focus: **local AI models, model fine-tuning and reducing dependency on external API-based generation.**
+* Automated question-paper generation using **LLMs, structured templates and academic constraints**
+* Automated **CO mapping and Bloom's Taxonomy alignment**
+* Implemented **marks distribution and blueprint compliance**
+* Built a multi-stage quality pipeline using **2 LLM reviewers, an arbiter and an independent blind solver**
+* Reduced out-of-syllabus questions by **95%** using syllabus-derived topic allocation
+* Implemented semantic duplicate detection using **IDF-weighted lexical similarity and local sentence embeddings**
+* Secured question-bank content using **AES-256-GCM + RSA-4096**
+* Added **IP restrictions, CSRF protection and rate limiting**
+* Supported **300+ faculty users**
+* Reduced manual assessment preparation effort by **90%**
 
-**Stack:** `Python` `Flask` `LLMs` `MySQL` `ReportLab` `NLP`
+**Tech:** `Python` `Flask` `MySQL` `Redis` `OpenAI API` `ReportLab` `NLP` `Embeddings`
 
 ---
 
-### Lakshya
+## 2. Lakshya
 
-An AI-enabled learning, assessment and career platform designed for students and academic workflows.
+**AI-driven placement and assessment platform for GM University**
 
-Core systems include:
+Lakshya is a student placement and assessment platform integrating AI-driven evaluation, personalized learning and multiple assessment workflows.
+
+### Platform
 
 * AI Tutor
 * Career Coach
 * AI Mock Interview
-* Aptitude Assessment
 * Technical Assessment
-* HR Interview
-* Coding Assessment
-* Skill Verification
+* HR Assessment
 * Project Viva
-* Academic dashboards
-* Performance reports
-* Role-based access control
-* Redis-backed session architecture
-* Security and authentication layers
+* Skill Assessment
+* Personalized practice generation
+* ATS-oriented resume analysis
 
-#### AI Proctoring & Assessment Integrity
+The platform has served **5,000+ university students** and processed **88,000+ AI evaluation requests** across Technical, HR and Project Viva assessments.
 
-The **AI Proctoring system is part of Lakshya**, not a separate project.
+### AI & Backend Engineering
 
-It provides computer-vision and telemetry-based monitoring for Lakshya assessments.
+* Built an adaptive learning engine that identifies student mastery gaps and generates personalized practice sets
+* Implemented asynchronous **Redis-based workers** for concurrent LLM workloads
+* Added worker heartbeat monitoring for long-running AI tasks
+* Maintained **<50 ms UI response latency** for key workflows
+* Optimized SQL queries and Redis usage for performance
+* Implemented **prompt-injection guardrails**
+* Added off-topic detection and redirection
+* Implemented Redis-backed rate limiting
 
-Detection and integrity signals include:
+### AI Proctoring
 
-* Face presence
+AI Proctoring is an **integrated component of Lakshya's assessment system**.
+
+It combines computer vision, temporal analysis and assessment telemetry to monitor assessment integrity.
+
+Core monitoring capabilities include:
+
+* Face presence detection
 * Multiple-person detection
 * Identity continuity
-* Head-pose estimation
+* Head-pose analysis
 * Gaze behaviour
 * Device / phone detection
-* Face occlusion
+* Face occlusion detection
 * Assessment telemetry
 * Temporal violation analysis
 * Server-authoritative assessment decisions
 
-The architecture separates:
+The integrity architecture follows:
 
 ```text
 Observation
@@ -121,159 +141,148 @@ Evidence
 Decision
 ```
 
-This allows transient camera noise to be evaluated over time instead of turning one bad frame into an instant violation.
+This allows individual noisy observations to be evaluated as part of a temporal evidence pipeline rather than treating every camera fluctuation as a violation.
 
-**Lakshya Stack:** `PHP` `JavaScript` `MySQL` `Redis` `Python` `AI/ML` `Computer Vision`
-
----
-
-### LEAP
-
-A separate academic and learning platform focused on institutional workflows, student learning and academic management.
-
-The platform includes systems for:
-
-* Student learning workflows
-* Academic activities
-* Faculty workflows
-* Assessments
-* Academic reporting
-* Timetable-related workflows
-* Coordinator and HOD operations
-* Institutional dashboards
-
-LEAP is designed around real academic workflows rather than being another CRUD application with an AI sticker slapped onto it.
-
-**Stack:** `PHP` `JavaScript` `MySQL` `Redis` `Apache`
+**Tech:** `PHP` `JavaScript` `MySQL` `Redis` `OpenAI API` `Python` `Computer Vision`
 
 ---
 
-### AI Career & Interview Systems
+## 3. LEAP — E-Learning Platform
 
-AI-driven systems for:
+**University-wide e-learning platform for GM University**
 
-* Career guidance
-* Mock interviews
-* Technical assessments
-* HR interviews
-* Coding assessments
-* Performance analysis
-* Skill evaluation
+A separate academic platform designed to centralize learning and institutional workflows across multiple departments.
 
-**Stack:** `Python` `LLMs` `JavaScript` `Web Speech API` `CodeMirror` `MySQL`
+### Key Engineering Work
+
+* Architected and deployed a university-wide e-learning platform
+* Supported **15,000+ students**
+* Designed backend and database architecture for:
+
+  * Courses
+  * Internships
+  * Academic programs
+* Built modular student workflows for enrolling in courses, internships and programs
+* Centralized academic workflows and automation
+* Reduced administrative workload by **70%**
+
+**Tech:** `PHP` `MySQL` `JavaScript` `Redis` `HTML` `CSS`
 
 ---
 
-## Tech Stack
+# Technical Skills
 
-### Languages
+## Programming Languages
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42" height="42" alt="Python"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="42" height="42" alt="PHP"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="42" height="42" alt="Java"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="42" height="42" alt="C"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="42" height="42" alt="C++"/>
 </p>
 
-### AI / Machine Learning
+`Python` `PHP` `JavaScript` `C++`
+
+---
+
+## AI & Machine Learning
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" width="42" height="42" alt="PyTorch"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" width="42" height="42" alt="TensorFlow"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="42" height="42" alt="Scikit-learn"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="42" height="42" alt="OpenCV"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas"/>
 </p>
 
-**Focus Areas**
+`LangChain` `LangGraph` `LLMs` `Generative AI` `RAG` `Prompt Engineering` `NLP` `TensorFlow` `Scikit-learn` `OpenCV`
 
-`Machine Learning` `Deep Learning` `Computer Vision` `Generative AI` `LLMs` `NLP` `AI Agents` `Embeddings` `RAG` `Model Evaluation`
+---
 
-### Backend & Web
+## Backend & APIs
 
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original.svg" width="42" height="42" alt="Flask"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" width="42" height="42" alt="PHP"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="MySQL"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="42" height="42" alt="Redis"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="48" height="48" alt="Node.js"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="42" height="42" alt="HTML5"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="42" height="42" alt="CSS3"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="48" height="48" alt="MySQL"/>
 </p>
 
-### Cloud / Infrastructure / Tools
-
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" width="42" height="42" alt="Google Cloud"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="42" height="42" alt="Git"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="42" height="42" alt="GitHub"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="42" height="42" alt="Linux"/>
-</p>
-
-**Tools & Technologies**
-
-`Git` `GitHub` `REST APIs` `MySQL` `MariaDB` `Redis` `Apache` `XAMPP` `Google Cloud` `CUDA` `Ollama`
+`Flask` `REST APIs` `Redis` `SQL Optimization` `Asynchronous Workers`
 
 ---
 
-## Areas I'm Exploring
+## Databases & Data
 
-### Generative AI
+`MySQL` `Trieve` `ChromaDB` `Redis`
+
+---
+
+## Frontend
+
+`React` `HTML5` `CSS3` `JavaScript`
+
+---
+
+## Core Computer Science
+
+`Data Structures & Algorithms`
+
+`Object-Oriented Programming`
+
+`DBMS`
+
+`Operating Systems`
+
+`Computer Networks`
+
+---
+
+# What I'm Currently Exploring
+
+## Generative AI
 
 * LLM application development
-* Local LLM inference
-* Fine-tuning
-* RAG
-* Embeddings
+* RAG systems
 * Structured generation
-* AI agents
-* Tool calling
-* AI evaluation
 * Prompt engineering
+* LLM evaluation
+* AI agents
+* LangGraph workflows
+* Local LLM inference
+* Model fine-tuning
 
-### Computer Vision
+## Computer Vision
 
 * Face detection
-* Face recognition
+* Identity verification
 * Head-pose estimation
-* Gaze estimation
+* Gaze analysis
 * Object detection
-* Image preprocessing
 * Real-time vision pipelines
+* Assessment integrity systems
 
-### Security & Privacy
+## AI Infrastructure
 
-* Zero-Knowledge Proofs
-* Authentication systems
-* Secure session management
-* Application security
+* Scalable inference pipelines
+* Redis-based workers
+* Concurrent AI workloads
+* Local model deployment
+* GPU-accelerated AI
+* AI system evaluation
+
+## Security & Privacy
+
+* Prompt-injection protection
+* Secure AI applications
 * API security
-* Cryptographic protocols
-
-### Local / Offline AI
-
-I'm particularly interested in AI systems that can operate with minimal dependency on external APIs.
-
-Current interests include:
-
-* Offline speech-to-speech assistants
-* Local LLM inference
-* Voice AI
-* Local embeddings
-* AI agents
-* Private AI infrastructure
+* Authentication systems
+* Zero-Knowledge Proofs
+* Privacy-preserving systems
 
 ---
 
-## Currently Learning
+# Currently Learning
 
 ```text
-Machine Learning
-Deep Learning
-Generative AI
 LLM Fine-Tuning
 AI Agents
 Voice AI
@@ -281,28 +290,40 @@ React.js
 Laravel
 Zero-Knowledge Proofs
 Advanced Computer Vision
+Local AI Systems
 ```
 
 ---
 
-## Collaboration
+# Collaboration
 
-I'm interested in collaborating on:
+I'm interested in collaborating on projects involving:
 
-* Offline AI assistants
-* AI agents for automation
-* Python-based AI systems
-* Computer vision systems
-* Generative AI applications
-* Education technology
-* Privacy-preserving authentication
-* Intelligent automation
+* Generative AI
+* AI Agents
+* AI automation
+* Offline / local AI
+* Computer Vision
+* Education Technology
+* Intelligent assessment systems
+* Backend engineering
+* Privacy-preserving AI systems
 
 ---
 
-## Let's Build Something Useful
+# Certifications
 
-If you're working on **AI, automation, computer vision, education technology, or intelligent software systems**, I'm interested in technically serious projects and collaborations.
+### Google Cloud Arcade Badges
+
+Hands-on experience with:
+
+`Compute Engine` `Cloud Functions` `BigQuery` `Kubernetes`
+
+### Introduction to Generative AI
+
+---
+
+# Connect With Me
 
 <p align="center">
   <a href="mailto:ladwarohit9@gmail.com">
@@ -319,5 +340,5 @@ If you're working on **AI, automation, computer vision, education technology, or
 ---
 
 <p align="center">
-  <i>Building systems that make computers do the boring work.</i>
+  <i>Building intelligent systems that solve real problems.</i>
 </p>
