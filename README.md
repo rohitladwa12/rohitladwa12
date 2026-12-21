@@ -23,22 +23,7 @@ AI Engineer • BTech AI & ML • Building LLM Systems, Intelligent Platforms & 
 
 ## About Me
 
-I'm a **BTech Artificial Intelligence & Machine Learning student** and **Student Software Developer Intern at Gem Ventures**, focused on building production-oriented AI systems, intelligent education platforms, and scalable backend infrastructure.
-
-My work focuses on:
-
-* **Generative AI & LLM applications**
-* **RAG & context-aware AI systems**
-* **Machine Learning & NLP**
-* **Computer Vision**
-* **AI-powered education platforms**
-* **AI assessment & evaluation systems**
-* **Backend architecture & REST APIs**
-* **Redis-based scalable systems**
-* **AI application security**
-* **Workflow automation**
-
-I've worked on systems supporting **15,000+ students, 300+ faculty users, and 5,000+ concurrent users**, combining AI services with real-world academic and placement workflows.
+I'm a **BTech AI & ML student** and **Student Software Developer Intern at Gem Ventures**. I build production AI systems, education platforms and backend infrastructure, serving **15,000+ students and 300+ faculty**.
 
 ```text
 AI / ML
@@ -58,22 +43,16 @@ Production Workflow
 
 ## 1. AI-Based Question Paper Generator
 
-**AI-powered question-paper generation and assessment platform for GM University**
-
-Built an end-to-end system for automating academic assessment preparation using LLMs and structured generation pipelines.
+**LLM-powered question paper generation for GM University**
 
 ### Key Engineering Work
 
-* Automated question-paper generation using **LLMs, structured templates and academic constraints**
-* Automated **CO mapping and Bloom's Taxonomy alignment**
-* Implemented **marks distribution and blueprint compliance**
-* Built a multi-stage quality pipeline using **2 LLM reviewers, an arbiter and an independent blind solver**
-* Reduced out-of-syllabus questions by **95%** using syllabus-derived topic allocation
-* Implemented semantic duplicate detection using **IDF-weighted lexical similarity and local sentence embeddings**
-* Secured question-bank content using **AES-256-GCM + RSA-4096**
-* Added **IP restrictions, CSRF protection and rate limiting**
-* Supported **300+ faculty users**
-* Reduced manual assessment preparation effort by **90%**
+* Automated **CO mapping, Bloom's Taxonomy alignment and blueprint compliance**
+* Built a quality pipeline with **2 LLM reviewers, an arbiter and a blind solver**
+* Reduced out-of-syllabus questions by **95%**
+* Detected duplicates using **lexical similarity and sentence embeddings**
+* Secured question banks with **AES-256-GCM + RSA-4096**, IP restrictions, CSRF protection and rate limiting
+* Cut manual preparation effort by **90%** for **300+ faculty**
 
 **Tech:** `Python` `Flask` `MySQL` `Redis` `OpenAI API` `ReportLab` `NLP` `Embeddings`
 
@@ -83,53 +62,22 @@ Built an end-to-end system for automating academic assessment preparation using 
 
 **AI-driven placement and assessment platform for GM University**
 
-Lakshya is a student placement and assessment platform integrating AI-driven evaluation, personalized learning and multiple assessment workflows.
-
 ### Platform
 
-* AI Tutor
-* Career Coach
-* AI Mock Interview
-* Technical Assessment
-* HR Assessment
-* Project Viva
-* Skill Assessment
-* Personalized practice generation
-* ATS-oriented resume analysis
+AI Tutor • Career Coach • AI Mock Interview • Technical, HR & Skill Assessments • Project Viva • Practice Generation • Resume Analysis
 
-The platform has served **5,000+ university students** and processed **88,000+ AI evaluation requests** across Technical, HR and Project Viva assessments.
+Served **5,000+ students** and processed **88,000+ AI evaluation requests**.
 
 ### AI & Backend Engineering
 
-* Built an adaptive learning engine that identifies student mastery gaps and generates personalized practice sets
-* Implemented asynchronous **Redis-based workers** for concurrent LLM workloads
-* Added worker heartbeat monitoring for long-running AI tasks
-* Maintained **<50 ms UI response latency** for key workflows
-* Optimized SQL queries and Redis usage for performance
-* Implemented **prompt-injection guardrails**
-* Added off-topic detection and redirection
-* Implemented Redis-backed rate limiting
+* Built adaptive practice that targets each student's mastery gaps
+* Ran concurrent LLM workloads on **Redis workers** with heartbeat monitoring
+* Kept UI response latency **under 50 ms** for key workflows
+* Added **prompt-injection guardrails**, off-topic redirection and rate limiting
 
 ### AI Proctoring
 
-AI Proctoring is an **integrated component of Lakshya's assessment system**.
-
-It combines computer vision, temporal analysis and assessment telemetry to monitor assessment integrity.
-
-Core monitoring capabilities include:
-
-* Face presence detection
-* Multiple-person detection
-* Identity continuity
-* Head-pose analysis
-* Gaze behaviour
-* Device / phone detection
-* Face occlusion detection
-* Assessment telemetry
-* Temporal violation analysis
-* Server-authoritative assessment decisions
-
-The integrity architecture follows:
+Computer vision and assessment telemetry monitor face presence, multiple persons, identity, head pose, gaze, phones and face occlusion. The server makes decisions from evidence over time, not single camera frames.
 
 ```text
 Observation
@@ -141,8 +89,6 @@ Evidence
 Decision
 ```
 
-This allows individual noisy observations to be evaluated as part of a temporal evidence pipeline rather than treating every camera fluctuation as a violation.
-
 **Tech:** `PHP` `JavaScript` `MySQL` `Redis` `OpenAI API` `Python` `Computer Vision`
 
 ---
@@ -151,19 +97,11 @@ This allows individual noisy observations to be evaluated as part of a temporal 
 
 **University-wide e-learning platform for GM University**
 
-A separate academic platform designed to centralize learning and institutional workflows across multiple departments.
-
 ### Key Engineering Work
 
-* Architected and deployed a university-wide e-learning platform
-* Supported **15,000+ students**
-* Designed backend and database architecture for:
-
-  * Courses
-  * Internships
-  * Academic programs
-* Built modular student workflows for enrolling in courses, internships and programs
-* Centralized academic workflows and automation
+* Architected and deployed the platform for **15,000+ students**
+* Designed the backend and database for courses, internships and academic programs
+* Built modular student enrollment workflows
 * Reduced administrative workload by **70%**
 
 **Tech:** `PHP` `MySQL` `JavaScript` `Redis` `HTML` `CSS`
@@ -224,59 +162,7 @@ A separate academic platform designed to centralize learning and institutional w
 
 ## Core Computer Science
 
-`Data Structures & Algorithms`
-
-`Object-Oriented Programming`
-
-`DBMS`
-
-`Operating Systems`
-
-`Computer Networks`
-
----
-
-# What I'm Currently Exploring
-
-## Generative AI
-
-* LLM application development
-* RAG systems
-* Structured generation
-* Prompt engineering
-* LLM evaluation
-* AI agents
-* LangGraph workflows
-* Local LLM inference
-* Model fine-tuning
-
-## Computer Vision
-
-* Face detection
-* Identity verification
-* Head-pose estimation
-* Gaze analysis
-* Object detection
-* Real-time vision pipelines
-* Assessment integrity systems
-
-## AI Infrastructure
-
-* Scalable inference pipelines
-* Redis-based workers
-* Concurrent AI workloads
-* Local model deployment
-* GPU-accelerated AI
-* AI system evaluation
-
-## Security & Privacy
-
-* Prompt-injection protection
-* Secure AI applications
-* API security
-* Authentication systems
-* Zero-Knowledge Proofs
-* Privacy-preserving systems
+`Data Structures & Algorithms` `OOP` `DBMS` `Operating Systems` `Computer Networks`
 
 ---
 
@@ -297,25 +183,13 @@ Local AI Systems
 
 # Collaboration
 
-I'm interested in collaborating on projects involving:
-
-* Generative AI
-* AI Agents
-* AI automation
-* Offline / local AI
-* Computer Vision
-* Education Technology
-* Intelligent assessment systems
-* Backend engineering
-* Privacy-preserving AI systems
+Open to projects in **AI agents and automation, local AI, computer vision, education technology and privacy-preserving backend systems**.
 
 ---
 
 # Certifications
 
 ### Google Cloud Arcade Badges
-
-Hands-on experience with:
 
 `Compute Engine` `Cloud Functions` `BigQuery` `Kubernetes`
 
